@@ -1,13 +1,11 @@
 ---
-title: Dada
+title: Martini vs Hanačka
 slug: dada
-type: poezie
+type: dada
 author: kuba
 year: 2008
 tags: ["dada", "flow"]
 ---
-
-## Martini vs Hanačka
 
 Pána s příchutí mozku, vrána mojí trosku
 chladu, temnu nad ránem, bez přímého slunečního světla
