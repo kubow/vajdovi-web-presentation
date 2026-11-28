@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="../favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="all" />
+    <meta name="theme-color" content="#1a202c" />
+    <link rel="manifest" href="../manifest.json" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="SvelteKit MDSvex Blog Template - A modern blog template" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;:?!()[]{}%#@" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;:?!()[]{}%#@" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,;:?!()[]{}%#@" rel="stylesheet" />
+    </noscript>
+    <link href="../_app/immutable/entry/start.B5nN3V7G.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DclECHGd.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/BH_gtcv4.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/B9nrx-aE.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/CDlQKzVS.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/B198uzf5.js" rel="modulepreload">
+		<link href="../_app/immutable/entry/app.B6yJnksk.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/0.BUZxZ8MP.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/csoWB143.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/C5uLJVcd.js" rel="modulepreload">
+		<link href="../_app/immutable/nodes/11.CMqtqeT1.js" rel="modulepreload">
+		<link href="../_app/immutable/chunks/OrCN-Tsb.js" rel="modulepreload">
+		
+		<link href="../_app/immutable/assets/0.BOcNtrAk.css" rel="stylesheet">
+    <script>
+      // Unregister service workers in development mode
+      if ('serviceWorker' in navigator && (window.location.hostname === 'localhost' || window.location.hostname.includes('127.0.0.1'))) {
+        navigator.serviceWorker.getRegistrations().then(registrations => {
+          for (let registration of registrations) {
+            registration.unregister().then(success => {
+              console.log('Service worker unregistered in development mode:', success);
+            });
+          }
+        });
+      }
+
+      // Register service worker for PWA support only in production
+      if ('serviceWorker' in navigator && window.location.hostname !== 'localhost' && !window.location.hostname.includes('127.0.0.1')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+              console.log('Service Worker registered with scope:', registration.scope);
+            })
+            .catch(error => {
+              console.error('Service Worker registration failed:', error);
+            });
+        });
+      }
+    </script>
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><div class="min-h-dvh bg-white"><nav class="sticky top-0 z-10 backdrop-blur bg-white/70 border-b"><div class="max-w-5xl mx-auto px-4 py-3 flex items-center gap-4"><a href="../" class="font-semibold text-lg">Vajdovi.cz</a> <div class="ml-auto flex gap-3"><!--[--><!--[0--><a href="../" class="px-3 py-1.5 rounded-full hover:bg-gray-100 flex items-center justify-center " aria-label="Domů"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path d="M10.707 2.293a1 1 0 0 0-1.414 0l-7 7A1 1 0 0 0 3 11h1v5a2 2 0 0 0 2 2h2a1 1 0 0 0 1-1v-3h2v3a1 1 0 0 0 1 1h2a2 2 0 0 0 2-2v-5h1a1 1 0 0 0 .707-1.707l-7-7Z"></path></svg></a><!--]--><!--[1--><a href="../people" class="px-3 py-1.5 rounded-full hover:bg-gray-100 flex items-center justify-center " aria-label="Lidé"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-5 h-5"><path d="M10 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-7 8a7 7 0 1 1 14 0H3Z"></path></svg></a><!--]--><!--[-1--><a href="../art" class="px-3 py-1.5 rounded-full hover:bg-gray-100 ">Obrazy</a><!--]--><!--[-1--><a href="../arch" class="px-3 py-1.5 rounded-full hover:bg-gray-100 ">Instalace</a><!--]--><!--[-1--><a href="../text" class="px-3 py-1.5 rounded-full hover:bg-gray-100 ">Texty</a><!--]--><!--[-1--><a href="../music" class="px-3 py-1.5 rounded-full hover:bg-gray-100 ">Hudba</a><!--]--><!--]--></div></div></nav><!----> <main class="max-w-5xl mx-auto px-4 py-8"><!--[--><!--[--><!--[-1--><!--[--><!--[-1--><article class="prose max-w-none"><div class="text-6xl mb-4">📜</div> <h1 class="text-3xl font-bold">Kargo</h1> <!--[0--><p class="text-gray-600 capitalize">poezie</p><!--]--> <!--[0--><!--[--><p>Vidíš ji?<br/> Smělo to být utajeno…<br/> Cit… jí.<br/> 7 šťastných, ale ten poslední byl klam.<br/> Jí se to…<br/> Z líce motýlek ulpěl na nevidomém oku kyklopa -<br/> tedy, smím-li ho tak nazvat.<br/> Kyklope slepý máš chuť…<br/> doufej, že tě nikdo otrávit nechce<br/> … moc se jí to<br/> jí se to moc.<br/> Cítila by jsi to, pokud by to bylo ve tvých ústech…<br/> Hořkost světa<br/> Vidíš ji?<br/> Líbilo se jí to vůbec?<br/> Ne, ne…<br/> Nemá smysl se ptát na otázky, které nepostřehnou smysl<br/> toho, na co se chtěly ptát.<br/> Vše je falešné. Stejně jako zem,<br/> na které zrovna stojíš.<br/> Ať jsi, kde…<br/> kdyby jsi tak mohla být	… jsi<br/> Přišlo to něco. Mám tě pozdravit.<br/> Co mám ti říct, když nemám potřebu slov.<br/> Musím mluvit. Kde ticho vládne, není slov.<br/> Kde slova jsou, vše ostatní může být.<br/> I to nic.<br/> Proto nemám potřebu slov.</p> <p>Kok ti hodím do přírody,<br/> aby se z něj za padesát miliard let vyvinulo něco,<br/> co pochopí víc než já.<br/> Proto je tvá příroda posvátná.</p> <p>Nic slov a duši plnou myšlenek<br/> je ten důvod, který má za následek kolovrat.<br/> A proto nemám potřebu žít. Když přemýšlím.<br/> Doktore!<br/> Odoperujte mi prosím část myslícího aparátu.<br/> Chci…		Vy chcete?<br/> Ano, chtěl bych, tedy kdyby to šlo… žít.<br/> Nicméně ctnost…<br/> z líce motýlek<br/> vidí jej kyklop…<br/> přistál na jeho jediném oku<br/> a oslepil ho.<br/> Motýlek je ten sedmý šťastný, tak jako div.<br/> Skoro bych se vsadil, že falešný jest,<br/> jako ta země, na které stojíš.<br/> Máš ji ráda?<br/> Miluješ ji?<br/> Vstup do její postele, z níž každé ráno<br/> jen jednou vstaneš.<br/> A zeptej se jí.<br/> Odpověď: Chci a musím být tak krutá…<br/> Ale přesto je tvoje životní láska se mnou milostným vztahem i mne.<br/> Na co každé ráno ustupuješ?<br/> Vidíš ji?<br/> Kyklopa?</p><!--]--><!--]--></article><!--]--><!--]--><!--]--><!--]--><!--]--></main> <footer class="border-t py-8 text-center text-sm text-gray-500">© 2026 Rodina Vajdovi.cz</footer></div><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_1r3ix6l = {
+						base: new URL("..", location).pathname.slice(0, -1),
+						version: "1795891152051",
+						assets: "/vajdovi-web-presentation"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../_app/immutable/entry/start.B5nN3V7G.js").then(async (kit) => {
+						kit.init(__sveltekit_1r3ix6l);
+						const app = await import("../_app/immutable/entry/app.B6yJnksk.js");
+						kit.start(app, element, {
+							node_ids: [0, 11],
+							data: [null,{type:"data",data:null,uses:{}}],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
