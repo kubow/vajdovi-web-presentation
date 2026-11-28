@@ -6,7 +6,8 @@
     { href: '/people', label: 'Lidé' },
     { href: '/art', label: 'Obrazy' },
     { href: '/arch', label: 'Instalace' },
-    { href: '/text', label: 'Texty' }
+    { href: '/text', label: 'Texty' },
+    { href: '/music', label: 'Hudba' }
   ];
 </script>
 

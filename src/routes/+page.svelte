@@ -5,7 +5,8 @@
     { href: '/people', title: 'Lidé', description: 'Rodinné záznamy a dostupná fakta', icon: '👥' },
     { href: '/art', title: 'Obrazy', description: 'Kresby a digitální tvorba', icon: '🎨' },
     { href: '/arch', title: 'Instalace', description: 'Domy, prostory a sochy', icon: '🗿' },
-    { href: '/text', title: 'Texty', description: 'Poezie a próza', icon: '📜' }
+    { href: '/text', title: 'Texty', description: 'Poezie a próza', icon: '📜' },
+    { href: '/music', title: 'Hudba', description: 'Tracker moduly (Impulse Tracker)', icon: '🎹' }
   ];
 </script>
 

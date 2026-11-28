@@ -47,11 +47,32 @@ export type Text = {
   Component?: ComponentType;
 };
 
+export type Music = {
+  slug: string;
+  title: string;
+  album?: string;
+  track?: number;
+  filename?: string;
+  author?: string;
+  date?: string;
+  year?: number;
+  duration?: string;
+  channels?: number;
+  tracker?: string;
+  file?: string;
+  message?: string;
+  samples?: string[];
+  foreign?: boolean;
+  Component?: ComponentType;
+};
+
 const peopleModules = import.meta.glob('/src/content/people/*.md', { eager: true }) as Record<string, { metadata: any; default: ComponentType }>;
 const artModules    = import.meta.glob('/src/content/art/*.md',    { eager: true }) as Record<string, { metadata: any; default: ComponentType }>;
 const archModules   = import.meta.glob('/src/content/arch/*.md',   { eager: true }) as Record<string, { metadata: any; default: ComponentType }>; 
 const hobbyModules  = import.meta.glob('/src/content/hobbies/*.md',{ eager: true }) as Record<string, { metadata: any; default: ComponentType }>;
 const textyModules  = import.meta.glob('/src/content/text/*.md',  { eager: true }) as Record<string, { metadata: any; default: ComponentType }>;
+
+const musicModules  = import.meta.glob('/src/content/music/*.md', { eager: true }) as Record<string, { metadata: any; default: ComponentType }>;
 
 const slugFrom = (path: string) => path.split('/').pop()!.replace(/\.md$/, '');
 
@@ -112,4 +133,17 @@ export async function getTextItem(slug: string): Promise<Text | null> {
   if (!entry) return null;
   const [path, mod] = entry;
   return { ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Text;
+}
+
+export async function getMusic(): Promise<Music[]> {
+  return Object.entries(musicModules)
+    .map(([path, mod]) => ({ ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Music))
+    .sort((a, b) => Number(!!a.foreign) - Number(!!b.foreign) || (a.album ?? '').localeCompare(b.album ?? '') || (a.track ?? 0) - (b.track ?? 0));
+}
+
+export async function getMusicItem(slug: string): Promise<Music | null> {
+  const entry = Object.entries(musicModules).find(([p]) => p.endsWith(`/${slug}.md`));
+  if (!entry) return null;
+  const [path, mod] = entry;
+  return { ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Music;
 }
