@@ -1,9 +1,8 @@
-import { getArchItem } from '#lib/content';
+import { getArch, getArchItem } from '#lib/content';
 import type { Arch } from '#lib/content';
 
-export const entries = async () => {
-  return [{ slug: 'example' }];
-};
+// Prerender every item in src/content/arch/ (slug = file name)
+export const entries = async () => (await getArch()).map(({ slug }) => ({ slug }));
 
 export const load = async ({ params }) => {
   const art = await getArchItem(params.slug);

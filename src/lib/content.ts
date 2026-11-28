@@ -40,7 +40,7 @@ export type Hobby = {
 export type Text = {
   slug: string;
   title: string;
-  type?: 'poezie' | 'proza';
+  type?: 'poezie' | 'proza' | 'kaligram';
   author?: string;
   year?: string | number;
   tags?: string[];
@@ -57,13 +57,13 @@ const slugFrom = (path: string) => path.split('/').pop()!.replace(/\.md$/, '');
 
 export async function getPeople(): Promise<Person[]> {
   return Object.entries(peopleModules)
-    .map(([path, mod]) => ({ slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Person))
+    .map(([path, mod]) => ({ ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Person))
     .sort((a, b) => a.title.localeCompare(b.title));
 }
 
 export async function getArch(): Promise<Arch[]> {
   return Object.entries(archModules)
-    .map(([path, mod]) => ({ slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Arch))
+    .map(([path, mod]) => ({ ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Arch))
     .sort((a, b) => a.title.localeCompare(b.title));
 }
 
@@ -71,13 +71,13 @@ export async function getArchItem(slug: string): Promise<Arch | null> {
   const entry = Object.entries(archModules).find(([p]) => p.endsWith(`/${slug}.md`));
   if (!entry) return null;
   const [path, mod] = entry;
-  return { slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Arch;
+  return { ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Arch;
 }
 
 
 export async function getArt(): Promise<Art[]> {
   return Object.entries(artModules)
-    .map(([path, mod]) => ({ slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Art))
+    .map(([path, mod]) => ({ ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Art))
     .sort((a, b) => String(b.year ?? '').localeCompare(String(a.year ?? '')));
 }
 
@@ -85,12 +85,12 @@ export async function getArtItem(slug: string): Promise<Art | null> {
   const entry = Object.entries(artModules).find(([p]) => p.endsWith(`/${slug}.md`));
   if (!entry) return null;
   const [path, mod] = entry;
-  return { slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Art;
+  return { ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Art;
 }
 
 export async function getHobbies(): Promise<Hobby[]> {
   return Object.entries(hobbyModules)
-    .map(([path, mod]) => ({ slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Hobby))
+    .map(([path, mod]) => ({ ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Hobby))
     .sort((a, b) => a.title.localeCompare(b.title));
 }
 
@@ -98,12 +98,12 @@ export async function getPerson(slug: string): Promise<Person | null> {
   const entry = Object.entries(peopleModules).find(([p]) => p.endsWith(`/${slug}.md`));
   if (!entry) return null;
   const [path, mod] = entry;
-  return { slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Person;
+  return { ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Person;
 }
 
 export async function getTexty(): Promise<Text[]> {
   return Object.entries(textyModules)
-    .map(([path, mod]) => ({ slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Text))
+    .map(([path, mod]) => ({ ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Text))
     .sort((a, b) => a.title.localeCompare(b.title));
 }
 
@@ -111,5 +111,5 @@ export async function getTextItem(slug: string): Promise<Text | null> {
   const entry = Object.entries(textyModules).find(([p]) => p.endsWith(`/${slug}.md`));
   if (!entry) return null;
   const [path, mod] = entry;
-  return { slug: slugFrom(path), Component: mod.default, ...mod.metadata } as Text;
+  return { ...mod.metadata, slug: slugFrom(path), Component: mod.default } as Text;
 }

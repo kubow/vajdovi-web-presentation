@@ -7,8 +7,8 @@ year: 2014
 tags: ["love", "beauty"]
 ---
 
-Krása ženy  
-Krása muže  
-Kousek vztahu  
+Krása ženy
+Krása muže
+Kousek vztahu
 malá růže
 

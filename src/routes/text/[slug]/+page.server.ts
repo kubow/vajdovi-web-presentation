@@ -1,7 +1,4 @@
-// Explicitly list the text slugs for prerendering
-export const entries = async () => {
-  return [
-    { slug: 'zachod' },
-    { slug: 'krasa' }
-  ];
-};
+import { getTexty } from '#lib/content';
+
+// Prerender every text in src/content/text/ (slug = file name)
+export const entries = async () => (await getTexty()).map(({ slug }) => ({ slug }));

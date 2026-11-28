@@ -10,3 +10,10 @@ html, body, #svelte {
 }
 
 body { background: rgb(var(--bg)); color: rgb(var(--fg)); }
+
+/* Calligram texts: keep tabs and spacing exactly as written */
+.kaligram {
+  white-space: pre;
+  tab-size: 8;
+  overflow-x: auto;
+}

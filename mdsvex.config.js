@@ -1,4 +1,5 @@
 import remarkGfm from "remark-gfm";
+import remarkBreaks from "./remark-breaks.js";
 import { defineMDSveXConfig as defineConfig } from "mdsvex"
 
 const config = defineConfig({
@@ -8,7 +9,7 @@ const config = defineConfig({
     dashes: "oldschool",
   },
 
-  remarkPlugins: [remarkGfm],
+  remarkPlugins: [remarkGfm, remarkBreaks],
   rehypePlugins: [],
 })
 
